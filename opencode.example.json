@@ -1,0 +1,26 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "provider": {
+    "deepseek-fallback": {
+      "npm": "@ai-sdk/openai-compatible",
+      "name": "DeepSeek Auto-Fallback (Local)",
+      "options": {
+        "baseURL": "http://127.0.0.1:8080/v1",
+        "apiKey": "local-fallback"
+      },
+      "models": {
+        "deepseek-fallback": {
+          "name": "DeepSeek Flash (Auto-Fallback)",
+          "modalities": {
+            "input": ["text"],
+            "output": ["text"]
+          },
+          "limit": {
+            "context": 128000,
+            "output": 8192
+          }
+        }
+      }
+    }
+  }
+}

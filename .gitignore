@@ -1,0 +1,5 @@
+# Nunca mais copie ou suba o arquivo .env para o GitHub!
+.env
+__pycache__/
+*.pyc
+.DS_Store

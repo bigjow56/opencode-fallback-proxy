@@ -1,0 +1,44 @@
+[
+  {
+    "name": "tokenharbor-v4.1-flash-free",
+    "base_url": "https://tokenharbor.ai/v1",
+    "api_key_env": "TOKENHARBOR_API_KEY",
+    "model": "deepseek-v4.1-flash:free"
+  },
+  {
+    "name": "tokenharbor-v4-flash-free",
+    "base_url": "https://tokenharbor.ai/v1",
+    "api_key_env": "TOKENHARBOR_API_KEY",
+    "model": "deepseek-v4-flash:free"
+  },
+  {
+    "name": "sandbase-v4.1-flash-1214-free",
+    "base_url": "https://api.sandbase.ai/v1",
+    "api_key_env": "SANDBASE_API_KEY",
+    "model": "deepseek/deepseek-v4.1-flash-1214:free"
+  },
+  {
+    "name": "sandbase-v4.1-flash-free",
+    "base_url": "https://api.sandbase.ai/v1",
+    "api_key_env": "SANDBASE_API_KEY",
+    "model": "deepseek/deepseek-v4.1-flash:free"
+  },
+  {
+    "name": "orcarouter-free",
+    "base_url": "https://api.orcarouter.ai/v1",
+    "api_key_env": "ORCAROUTER_API_KEY",
+    "model": "deepseek/deepseek-v4.1-flash-1214-free"
+  },
+  {
+    "name": "openrouter-free",
+    "base_url": "https://openrouter.ai/api/v1",
+    "api_key_env": "OPENROUTER_API_KEY",
+    "model": "openrouter/free"
+  },
+  {
+    "name": "deepseek-official",
+    "base_url": "https://api.deepseek.com/v1",
+    "api_key_env": "DEEPSEEK_API_KEY",
+    "model": "deepseek-chat"
+  }
+]
